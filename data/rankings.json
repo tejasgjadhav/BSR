@@ -1,36 +1,36 @@
 {
-  "last_updated": "2026-12-03T05:00:03.164412+00:00",
+  "last_updated": "2026-12-04T02:30:02.660756+00:00",
   "current": {
     "claude_ai_finance": {
       "kindle": {
         "US": {
-          "rank": 180281,
+          "rank": 88081,
           "category": "Kindle Store",
           "all_ranks": [
             {
-              "rank": 180281,
+              "rank": 88081,
               "category": "Kindle Store"
             },
             {
-              "rank": 10,
+              "rank": 6,
               "category": "Valuation (Kindle Store)"
             },
             {
-              "rank": 23,
+              "rank": 15,
               "category": "Valuation (Books)"
             },
             {
-              "rank": 65,
-              "category": "Generative AI (Books)"
+              "rank": 25,
+              "category": "Generative AI (Kindle Store)"
             }
           ],
-          "timestamp": "2026-12-03T05:00:03.164412+00:00",
+          "timestamp": "2026-12-04T02:30:02.660756+00:00",
           "asin": "B0GSX73KF6",
           "url": "https://www.amazon.com/dp/B0GSX73KF6"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
           "rank": 60719,
@@ -55,7 +55,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GSX73KF6",
-          "url": "https://www.amazon.in/dp/B0GSX73KF6"
+          "url": "https://www.amazon.in/dp/B0GSX73KF6",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "rank": 361165,
@@ -80,7 +82,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GSX73KF6",
-          "url": "https://www.amazon.ca/dp/B0GSX73KF6"
+          "url": "https://www.amazon.ca/dp/B0GSX73KF6",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "rank": 859705,
@@ -107,7 +111,7 @@
           "asin": "B0GSX73KF6",
           "url": "https://www.amazon.com.au/dp/B0GSX73KF6",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 247995,
@@ -132,11 +136,13 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GSX73KF6",
-          "url": "https://www.amazon.de/dp/B0GSX73KF6"
+          "url": "https://www.amazon.de/dp/B0GSX73KF6",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "rank": 104458,
@@ -161,15 +167,17 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GSX73KF6",
-          "url": "https://www.amazon.it/dp/B0GSX73KF6"
+          "url": "https://www.amazon.it/dp/B0GSX73KF6",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 42214,
@@ -194,7 +202,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GSX73KF6",
-          "url": "https://www.amazon.com.br/dp/B0GSX73KF6"
+          "url": "https://www.amazon.com.br/dp/B0GSX73KF6",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "rank": 1190,
@@ -213,7 +223,7 @@
           "asin": "B0GSX73KF6",
           "url": "https://www.amazon.com.mx/dp/B0GSX73KF6",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "rank": 29061,
@@ -240,23 +250,23 @@
           "asin": "B0GSX73KF6",
           "url": "https://www.amazon.nl/dp/B0GSX73KF6",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       },
       "paperback": {
@@ -283,7 +293,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GV2SS77G",
-          "url": "https://www.amazon.com/dp/B0GV2SS77G"
+          "url": "https://www.amazon.com/dp/B0GV2SS77G",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "rank": 144694,
@@ -310,7 +322,7 @@
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.co.uk/Claude-Finance-Professionals-Institutional-Investment/dp/B0GV2SS77G/ref=tmm_pap_swatch_0",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "rank": 1248617,
@@ -335,7 +347,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GV2SS77G",
-          "url": "https://www.amazon.ca/dp/B0GV2SS77G"
+          "url": "https://www.amazon.ca/dp/B0GV2SS77G",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "rank": 4752,
@@ -354,7 +368,7 @@
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.com.au/dp/B0GV2SS77G",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 374985,
@@ -379,7 +393,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GV2SS77G",
-          "url": "https://www.amazon.de/dp/B0GV2SS77G"
+          "url": "https://www.amazon.de/dp/B0GV2SS77G",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "rank": 222,
@@ -402,7 +418,7 @@
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.fr/dp/B0GV2SS77G",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "rank": 160204,
@@ -427,15 +443,17 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GV2SS77G",
-          "url": "https://www.amazon.it/dp/B0GV2SS77G"
+          "url": "https://www.amazon.it/dp/B0GV2SS77G",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 233112,
@@ -456,7 +474,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GV2SS77G",
-          "url": "https://www.amazon.com.br/dp/B0GV2SS77G"
+          "url": "https://www.amazon.com.br/dp/B0GV2SS77G",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "rank": 32764,
@@ -483,7 +503,7 @@
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.com.mx/dp/B0GV2SS77G",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "rank": 127954,
@@ -510,7 +530,7 @@
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.nl/dp/B0GV2SS77G",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
           "rank": 33378,
@@ -532,12 +552,12 @@
           "timestamp": "2026-05-17T12:45:52.271012+00:00",
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.se/dp/B0GV2SS77G",
-          "last_error": "Rate limited (503)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
           "rank": 65614,
@@ -560,11 +580,11 @@
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.com.be/dp/B0GV2SS77G",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       },
       "hardcover": {
@@ -587,7 +607,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GVJPXVP8",
-          "url": "https://www.amazon.com/dp/B0GVJPXVP8"
+          "url": "https://www.amazon.com/dp/B0GVJPXVP8",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "rank": 897477,
@@ -606,11 +628,11 @@
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.co.uk/Claude-Finance-Professionals-Institutional-Investment/dp/B0GVJPXVP8/ref=tmm_pap_swatch_0",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "rank": 78,
@@ -623,7 +645,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GVJPXVP8",
-          "url": "https://www.amazon.ca/dp/B0GVJPXVP8"
+          "url": "https://www.amazon.ca/dp/B0GVJPXVP8",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "rank": 4752,
@@ -642,7 +666,7 @@
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.com.au/dp/B0GVJPXVP8",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 3521658,
@@ -667,11 +691,13 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GVJPXVP8",
-          "url": "https://www.amazon.de/dp/B0GVJPXVP8"
+          "url": "https://www.amazon.de/dp/B0GVJPXVP8",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "rank": 1506407,
@@ -696,15 +722,17 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GVJPXVP8",
-          "url": "https://www.amazon.it/dp/B0GVJPXVP8"
+          "url": "https://www.amazon.it/dp/B0GVJPXVP8",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 60,
@@ -721,7 +749,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GVJPXVP8",
-          "url": "https://www.amazon.com.br/dp/B0GVJPXVP8"
+          "url": "https://www.amazon.com.br/dp/B0GVJPXVP8",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "rank": 86,
@@ -744,7 +774,7 @@
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.com.mx/dp/B0GVJPXVP8",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "rank": 1081,
@@ -763,7 +793,7 @@
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.nl/dp/B0GVJPXVP8",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
           "rank": 526,
@@ -778,11 +808,11 @@
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.se/dp/B0GVJPXVP8",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
           "rank": 638,
@@ -797,11 +827,11 @@
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.com.be/dp/B0GVJPXVP8",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       }
     },
@@ -830,7 +860,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GS5RL6XS",
-          "url": "https://www.amazon.com/dp/B0GS5RL6XS"
+          "url": "https://www.amazon.com/dp/B0GS5RL6XS",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "rank": 256553,
@@ -857,7 +889,7 @@
           "asin": "B0GS5RL6XS",
           "url": "https://www.amazon.co.uk/dp/B0GS5RL6XS",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
           "rank": 91162,
@@ -882,7 +914,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GS5RL6XS",
-          "url": "https://www.amazon.in/dp/B0GS5RL6XS"
+          "url": "https://www.amazon.in/dp/B0GS5RL6XS",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "rank": 162114,
@@ -907,7 +941,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GS5RL6XS",
-          "url": "https://www.amazon.ca/dp/B0GS5RL6XS"
+          "url": "https://www.amazon.ca/dp/B0GS5RL6XS",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "rank": 638234,
@@ -934,27 +970,27 @@
           "asin": "B0GS5RL6XS",
           "url": "https://www.amazon.com.au/dp/B0GS5RL6XS",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 281451,
@@ -979,7 +1015,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GS5RL6XS",
-          "url": "https://www.amazon.com.br/dp/B0GS5RL6XS"
+          "url": "https://www.amazon.com.br/dp/B0GS5RL6XS",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "rank": 889,
@@ -998,7 +1036,7 @@
           "asin": "B0GS5RL6XS",
           "url": "https://www.amazon.com.mx/dp/B0GS5RL6XS",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "rank": 764,
@@ -1013,23 +1051,23 @@
           "asin": "B0GS5RL6XS",
           "url": "https://www.amazon.nl/dp/B0GS5RL6XS",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
-          "last_error": "Rate limited (503)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       },
       "paperback": {
@@ -1056,7 +1094,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "9357823662",
-          "url": "https://www.amazon.com/dp/9357823662"
+          "url": "https://www.amazon.com/dp/9357823662",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "rank": 221124,
@@ -1083,7 +1123,7 @@
           "asin": "9357823662",
           "url": "https://www.amazon.co.uk/AI-Prompts-Financial-Analysis-Practical/dp/9357823662/ref=tmm_pap_swatch_0",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "rank": 147,
@@ -1104,7 +1144,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "9357823662",
-          "url": "https://www.amazon.ca/dp/9357823662"
+          "url": "https://www.amazon.ca/dp/9357823662",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "rank": 928,
@@ -1119,7 +1161,7 @@
           "asin": "9357823662",
           "url": "https://www.amazon.com.au/dp/9357823662",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 1313474,
@@ -1144,7 +1186,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "9357823662",
-          "url": "https://www.amazon.de/dp/9357823662"
+          "url": "https://www.amazon.de/dp/9357823662",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "rank": 441,
@@ -1167,7 +1211,7 @@
           "asin": "9357823662",
           "url": "https://www.amazon.fr/dp/9357823662",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "rank": 1107818,
@@ -1188,15 +1232,17 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "9357823662",
-          "url": "https://www.amazon.it/dp/9357823662"
+          "url": "https://www.amazon.it/dp/9357823662",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 536365,
@@ -1217,7 +1263,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "9357823662",
-          "url": "https://www.amazon.com.br/dp/9357823662"
+          "url": "https://www.amazon.com.br/dp/9357823662",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "rank": 18998,
@@ -1244,7 +1292,7 @@
           "asin": "9357823662",
           "url": "https://www.amazon.com.mx/dp/9357823662",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "rank": 732,
@@ -1263,23 +1311,23 @@
           "asin": "9357823662",
           "url": "https://www.amazon.nl/dp/9357823662",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       }
     },
@@ -1308,11 +1356,13 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0D8R41W2F",
-          "url": "https://www.amazon.com/dp/B0D8R41W2F"
+          "url": "https://www.amazon.com/dp/B0D8R41W2F",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
           "rank": 242657,
@@ -1337,7 +1387,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0D8R41W2F",
-          "url": "https://www.amazon.in/dp/B0D8R41W2F"
+          "url": "https://www.amazon.in/dp/B0D8R41W2F",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "rank": 5,
@@ -1352,11 +1404,11 @@
           "asin": "B0D8R41W2F",
           "url": "https://www.amazon.ca/dp/B0D8R41W2F",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 906721,
@@ -1381,23 +1433,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0D8R41W2F",
-          "url": "https://www.amazon.de/dp/B0D8R41W2F"
+          "url": "https://www.amazon.de/dp/B0D8R41W2F",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 859418,
@@ -1422,31 +1476,33 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0D8R41W2F",
-          "url": "https://www.amazon.com.br/dp/B0D8R41W2F"
+          "url": "https://www.amazon.com.br/dp/B0D8R41W2F",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       },
       "paperback": {
@@ -1461,19 +1517,21 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GWWG34W6",
-          "url": "https://www.amazon.com/dp/B0GWWG34W6"
+          "url": "https://www.amazon.com/dp/B0GWWG34W6",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 3941,
@@ -1490,23 +1548,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GWWG34W6",
-          "url": "https://www.amazon.de/dp/B0GWWG34W6"
+          "url": "https://www.amazon.de/dp/B0GWWG34W6",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 4230,
@@ -1519,31 +1579,33 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GWWG34W6",
-          "url": "https://www.amazon.com.br/dp/B0GWWG34W6"
+          "url": "https://www.amazon.com.br/dp/B0GWWG34W6",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       },
       "hardcover": {
@@ -1558,23 +1620,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H9FCDVVB",
-          "url": "https://www.amazon.com/dp/B0H9FCDVVB"
+          "url": "https://www.amazon.com/dp/B0H9FCDVVB",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 3941,
@@ -1595,51 +1659,53 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H9FCDVVB",
-          "url": "https://www.amazon.de/dp/B0H9FCDVVB"
+          "url": "https://www.amazon.de/dp/B0H9FCDVVB",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       }
     },
@@ -1668,11 +1734,13 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0G7YSZZJM",
-          "url": "https://www.amazon.com/dp/B0G7YSZZJM"
+          "url": "https://www.amazon.com/dp/B0G7YSZZJM",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
           "rank": 136549,
@@ -1697,35 +1765,37 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0G7YSZZJM",
-          "url": "https://www.amazon.in/dp/B0G7YSZZJM"
+          "url": "https://www.amazon.in/dp/B0G7YSZZJM",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 693911,
@@ -1750,31 +1820,33 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0G7YSZZJM",
-          "url": "https://www.amazon.com.br/dp/B0G7YSZZJM"
+          "url": "https://www.amazon.com.br/dp/B0G7YSZZJM",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       },
       "paperback": {
@@ -1797,39 +1869,41 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GWHZLVK8",
-          "url": "https://www.amazon.com/dp/B0GWHZLVK8"
+          "url": "https://www.amazon.com/dp/B0GWHZLVK8",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 1063,
@@ -1850,31 +1924,33 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GWHZLVK8",
-          "url": "https://www.amazon.com.br/dp/B0GWHZLVK8"
+          "url": "https://www.amazon.com.br/dp/B0GWHZLVK8",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       }
     },
@@ -1903,7 +1979,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GSBV7QX9",
-          "url": "https://www.amazon.com/dp/B0GSBV7QX9"
+          "url": "https://www.amazon.com/dp/B0GSBV7QX9",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "rank": 1568,
@@ -1918,11 +1996,11 @@
           "asin": "B0GSBV7QX9",
           "url": "https://www.amazon.co.uk/dp/B0GSBV7QX9",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "rank": 172,
@@ -1943,7 +2021,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GSBV7QX9",
-          "url": "https://www.amazon.ca/dp/B0GSBV7QX9"
+          "url": "https://www.amazon.ca/dp/B0GSBV7QX9",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "rank": 928,
@@ -1958,7 +2038,7 @@
           "asin": "B0GSBV7QX9",
           "url": "https://www.amazon.com.au/dp/B0GSBV7QX9",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 2358310,
@@ -1983,11 +2063,13 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GSBV7QX9",
-          "url": "https://www.amazon.de/dp/B0GSBV7QX9"
+          "url": "https://www.amazon.de/dp/B0GSBV7QX9",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "rank": 537926,
@@ -2004,15 +2086,17 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GSBV7QX9",
-          "url": "https://www.amazon.it/dp/B0GSBV7QX9"
+          "url": "https://www.amazon.it/dp/B0GSBV7QX9",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 776987,
@@ -2029,7 +2113,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0GSBV7QX9",
-          "url": "https://www.amazon.com.br/dp/B0GSBV7QX9"
+          "url": "https://www.amazon.com.br/dp/B0GSBV7QX9",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "rank": 290,
@@ -2052,7 +2138,7 @@
           "asin": "B0GSBV7QX9",
           "url": "https://www.amazon.com.mx/dp/B0GSBV7QX9",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "rank": 764,
@@ -2071,23 +2157,23 @@
           "asin": "B0GSBV7QX9",
           "url": "https://www.amazon.nl/dp/B0GSBV7QX9",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
-          "last_error": "Rate limited (503)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       }
     },
@@ -2116,11 +2202,13 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H1R2GZX9",
-          "url": "https://www.amazon.com/dp/B0H1R2GZX9"
+          "url": "https://www.amazon.com/dp/B0H1R2GZX9",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
           "rank": 150546,
@@ -2145,7 +2233,9 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H1R2GZX9",
-          "url": "https://www.amazon.in/dp/B0H1R2GZX9"
+          "url": "https://www.amazon.in/dp/B0H1R2GZX9",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "rank": 1777,
@@ -2166,11 +2256,13 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H1R2GZX9",
-          "url": "https://www.amazon.ca/dp/B0H1R2GZX9"
+          "url": "https://www.amazon.ca/dp/B0H1R2GZX9",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 958401,
@@ -2195,23 +2287,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H1R2GZX9",
-          "url": "https://www.amazon.de/dp/B0H1R2GZX9"
+          "url": "https://www.amazon.de/dp/B0H1R2GZX9",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 329189,
@@ -2236,31 +2330,33 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H1R2GZX9",
-          "url": "https://www.amazon.com.br/dp/B0H1R2GZX9"
+          "url": "https://www.amazon.com.br/dp/B0H1R2GZX9",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       },
       "paperback": {
@@ -2287,15 +2383,17 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H2CZKK2W",
-          "url": "https://www.amazon.com/dp/B0H2CZKK2W"
+          "url": "https://www.amazon.com/dp/B0H2CZKK2W",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "rank": 1864601,
@@ -2320,11 +2418,13 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H2CZKK2W",
-          "url": "https://www.amazon.ca/dp/B0H2CZKK2W"
+          "url": "https://www.amazon.ca/dp/B0H2CZKK2W",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 463224,
@@ -2349,23 +2449,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H2CZKK2W",
-          "url": "https://www.amazon.de/dp/B0H2CZKK2W"
+          "url": "https://www.amazon.de/dp/B0H2CZKK2W",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 264781,
@@ -2386,31 +2488,33 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H2CZKK2W",
-          "url": "https://www.amazon.com.br/dp/B0H2CZKK2W"
+          "url": "https://www.amazon.com.br/dp/B0H2CZKK2W",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       },
       "hardcover": {
@@ -2437,15 +2541,17 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H2CWS6K7",
-          "url": "https://www.amazon.com/dp/B0H2CWS6K7"
+          "url": "https://www.amazon.com/dp/B0H2CWS6K7",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "rank": 1777,
@@ -2466,11 +2572,13 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H2CWS6K7",
-          "url": "https://www.amazon.ca/dp/B0H2CWS6K7"
+          "url": "https://www.amazon.ca/dp/B0H2CWS6K7",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 181,
@@ -2491,23 +2599,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H2CWS6K7",
-          "url": "https://www.amazon.de/dp/B0H2CWS6K7"
+          "url": "https://www.amazon.de/dp/B0H2CWS6K7",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 276,
@@ -2524,31 +2634,33 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H2CWS6K7",
-          "url": "https://www.amazon.com.br/dp/B0H2CWS6K7"
+          "url": "https://www.amazon.com.br/dp/B0H2CWS6K7",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       }
     },
@@ -2577,23 +2689,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H57YSP56",
-          "url": "https://www.amazon.com/dp/B0H57YSP56"
+          "url": "https://www.amazon.com/dp/B0H57YSP56",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 1031519,
@@ -2618,23 +2732,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H57YSP56",
-          "url": "https://www.amazon.de/dp/B0H57YSP56"
+          "url": "https://www.amazon.de/dp/B0H57YSP56",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 721075,
@@ -2659,31 +2775,33 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H57YSP56",
-          "url": "https://www.amazon.com.br/dp/B0H57YSP56"
+          "url": "https://www.amazon.com.br/dp/B0H57YSP56",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       },
       "paperback": {
@@ -2710,23 +2828,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H9B6HXK2",
-          "url": "https://www.amazon.com/dp/B0H9B6HXK2"
+          "url": "https://www.amazon.com/dp/B0H9B6HXK2",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 1956,
@@ -2747,23 +2867,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H9B6HXK2",
-          "url": "https://www.amazon.de/dp/B0H9B6HXK2"
+          "url": "https://www.amazon.de/dp/B0H9B6HXK2",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 17863,
@@ -2776,31 +2898,33 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H9B6HXK2",
-          "url": "https://www.amazon.com.br/dp/B0H9B6HXK2"
+          "url": "https://www.amazon.com.br/dp/B0H9B6HXK2",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       },
       "hardcover": {
@@ -2827,23 +2951,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H99G7KFX",
-          "url": "https://www.amazon.com/dp/B0H99G7KFX"
+          "url": "https://www.amazon.com/dp/B0H99G7KFX",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 1956,
@@ -2864,23 +2990,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H99G7KFX",
-          "url": "https://www.amazon.de/dp/B0H99G7KFX"
+          "url": "https://www.amazon.de/dp/B0H99G7KFX",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 17863,
@@ -2893,31 +3021,33 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H99G7KFX",
-          "url": "https://www.amazon.com.br/dp/B0H99G7KFX"
+          "url": "https://www.amazon.com.br/dp/B0H99G7KFX",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       }
     },
@@ -2946,23 +3076,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H2TGNDDV",
-          "url": "https://www.amazon.com/dp/B0H2TGNDDV"
+          "url": "https://www.amazon.com/dp/B0H2TGNDDV",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 18802,
@@ -2987,23 +3119,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H2TGNDDV",
-          "url": "https://www.amazon.de/dp/B0H2TGNDDV"
+          "url": "https://www.amazon.de/dp/B0H2TGNDDV",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "rank": 817290,
@@ -3028,31 +3162,33 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H2TGNDDV",
-          "url": "https://www.amazon.com.br/dp/B0H2TGNDDV"
+          "url": "https://www.amazon.com.br/dp/B0H2TGNDDV",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       },
       "paperback": {
@@ -3067,23 +3203,25 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H32M1F9Q",
-          "url": "https://www.amazon.com/dp/B0H32M1F9Q"
+          "url": "https://www.amazon.com/dp/B0H32M1F9Q",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 360341,
@@ -3108,73 +3246,75 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H32M1F9Q",
-          "url": "https://www.amazon.de/dp/B0H32M1F9Q"
+          "url": "https://www.amazon.de/dp/B0H32M1F9Q",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       },
       "hardcover": {
         "US": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IN": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "DE": {
           "rank": 1226236,
@@ -3195,51 +3335,53 @@
           ],
           "timestamp": "2026-12-03T05:00:03.164412+00:00",
           "asin": "B0H98B8CMY",
-          "url": "https://www.amazon.de/dp/B0H98B8CMY"
+          "url": "https://www.amazon.de/dp/B0H98B8CMY",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "JP": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BR": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-03T05:00:03.164412+00:00"
+          "error_timestamp": "2026-12-04T02:30:02.660756+00:00"
         }
       }
     }
@@ -3248,11 +3390,6 @@
     "claude_ai_finance": {
       "kindle": {
         "US": [
-          {
-            "date": "2026-10-11",
-            "rank": 112192,
-            "category": "Kindle Store"
-          },
           {
             "date": "2026-10-12",
             "rank": 264097,
@@ -3696,6 +3833,11 @@
           {
             "date": "2026-12-03",
             "rank": 180281,
+            "category": "Kindle Store"
+          },
+          {
+            "date": "2026-12-04",
+            "rank": 88081,
             "category": "Kindle Store"
           }
         ],
