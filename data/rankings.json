@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T02:30:03.590825+00:00",
+  "last_updated": "2026-12-29T05:00:06.046738+00:00",
   "current": {
     "claude_ai_finance": {
       "kindle": {
@@ -26,11 +26,13 @@
           ],
           "timestamp": "2026-12-29T02:30:03.590825+00:00",
           "asin": "B0GSX73KF6",
-          "url": "https://www.amazon.com/dp/B0GSX73KF6"
+          "url": "https://www.amazon.com/dp/B0GSX73KF6",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
           "rank": 75213,
@@ -55,7 +57,9 @@
           ],
           "timestamp": "2026-12-29T02:30:03.590825+00:00",
           "asin": "B0GSX73KF6",
-          "url": "https://www.amazon.in/dp/B0GSX73KF6"
+          "url": "https://www.amazon.in/dp/B0GSX73KF6",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
           "rank": 418566,
@@ -80,7 +84,9 @@
           ],
           "timestamp": "2026-12-29T02:30:03.590825+00:00",
           "asin": "B0GSX73KF6",
-          "url": "https://www.amazon.ca/dp/B0GSX73KF6"
+          "url": "https://www.amazon.ca/dp/B0GSX73KF6",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "rank": 859705,
@@ -107,7 +113,7 @@
           "asin": "B0GSX73KF6",
           "url": "https://www.amazon.com.au/dp/B0GSX73KF6",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
           "rank": 518076,
@@ -132,18 +138,20 @@
           ],
           "timestamp": "2026-12-29T02:30:03.590825+00:00",
           "asin": "B0GSX73KF6",
-          "url": "https://www.amazon.de/dp/B0GSX73KF6"
+          "url": "https://www.amazon.de/dp/B0GSX73KF6",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
-          "rank": 21975,
+          "rank": 21980,
           "category": "Kindle Store",
           "all_ranks": [
             {
-              "rank": 21975,
+              "rank": 21980,
               "category": "Kindle Store"
             },
             {
@@ -159,40 +167,40 @@
               "category": "Impresa, strategia e gestione"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GSX73KF6",
           "url": "https://www.amazon.it/dp/B0GSX73KF6"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 88921,
+          "rank": 93636,
           "category": "Loja Kindle",
           "all_ranks": [
             {
-              "rank": 88921,
+              "rank": 93636,
               "category": "Loja Kindle"
             },
             {
-              "rank": 183,
+              "rank": 193,
               "category": "Importados sobre Investimento"
             },
             {
-              "rank": 423,
+              "rank": 440,
               "category": "Computação, internet e mídia digital em inglês"
             },
             {
-              "rank": 428,
+              "rank": 444,
               "category": "Computação, Informática e Mídias Digitais em Línguas Estrangeiras"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GSX73KF6",
           "url": "https://www.amazon.com.br/dp/B0GSX73KF6"
         },
@@ -213,7 +221,7 @@
           "asin": "B0GSX73KF6",
           "url": "https://www.amazon.com.mx/dp/B0GSX73KF6",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "rank": 29061,
@@ -240,23 +248,23 @@
           "asin": "B0GSX73KF6",
           "url": "https://www.amazon.nl/dp/B0GSX73KF6",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       },
       "paperback": {
@@ -283,7 +291,9 @@
           ],
           "timestamp": "2026-12-29T02:30:03.590825+00:00",
           "asin": "B0GV2SS77G",
-          "url": "https://www.amazon.com/dp/B0GV2SS77G"
+          "url": "https://www.amazon.com/dp/B0GV2SS77G",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "UK": {
           "rank": 144694,
@@ -310,7 +320,7 @@
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.co.uk/Claude-Finance-Professionals-Institutional-Investment/dp/B0GV2SS77G/ref=tmm_pap_swatch_0",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
           "rank": 298640,
@@ -335,7 +345,9 @@
           ],
           "timestamp": "2026-12-29T02:30:03.590825+00:00",
           "asin": "B0GV2SS77G",
-          "url": "https://www.amazon.ca/dp/B0GV2SS77G"
+          "url": "https://www.amazon.ca/dp/B0GV2SS77G",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "rank": 4752,
@@ -354,7 +366,7 @@
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.com.au/dp/B0GV2SS77G",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
           "rank": 261922,
@@ -379,7 +391,9 @@
           ],
           "timestamp": "2026-12-29T02:30:03.590825+00:00",
           "asin": "B0GV2SS77G",
-          "url": "https://www.amazon.de/dp/B0GV2SS77G"
+          "url": "https://www.amazon.de/dp/B0GV2SS77G",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "FR": {
           "rank": 222,
@@ -402,7 +416,7 @@
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.fr/dp/B0GV2SS77G",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "rank": 263594,
@@ -427,22 +441,24 @@
           ],
           "timestamp": "2026-12-29T02:30:03.590825+00:00",
           "asin": "B0GV2SS77G",
-          "url": "https://www.amazon.it/dp/B0GV2SS77G"
+          "url": "https://www.amazon.it/dp/B0GV2SS77G",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 282056,
+          "rank": 280075,
           "category": "Livros",
           "all_ranks": [
             {
-              "rank": 282056,
+              "rank": 280075,
               "category": "Livros"
             },
             {
@@ -450,11 +466,11 @@
               "category": "Importados sobre Finanças Corporativas"
             },
             {
-              "rank": 340,
+              "rank": 334,
               "category": "Importados sobre Finanças e Investimentos"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.com.br/dp/B0GV2SS77G"
         },
@@ -483,7 +499,7 @@
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.com.mx/dp/B0GV2SS77G",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "rank": 127954,
@@ -510,7 +526,7 @@
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.nl/dp/B0GV2SS77G",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "rank": 33378,
@@ -533,11 +549,11 @@
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.se/dp/B0GV2SS77G",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "rank": 65614,
@@ -560,11 +576,11 @@
           "asin": "B0GV2SS77G",
           "url": "https://www.amazon.com.be/dp/B0GV2SS77G",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       },
       "hardcover": {
@@ -587,7 +603,9 @@
           ],
           "timestamp": "2026-12-29T02:30:03.590825+00:00",
           "asin": "B0GVJPXVP8",
-          "url": "https://www.amazon.com/dp/B0GVJPXVP8"
+          "url": "https://www.amazon.com/dp/B0GVJPXVP8",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "UK": {
           "rank": 897477,
@@ -605,12 +623,12 @@
           "timestamp": "2026-05-22T13:07:23.173341+00:00",
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.co.uk/Claude-Finance-Professionals-Institutional-Investment/dp/B0GVJPXVP8/ref=tmm_pap_swatch_0",
-          "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "last_error": "Bot detection",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
-          "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
           "rank": 40,
@@ -623,7 +641,9 @@
           ],
           "timestamp": "2026-12-29T02:30:03.590825+00:00",
           "asin": "B0GVJPXVP8",
-          "url": "https://www.amazon.ca/dp/B0GVJPXVP8"
+          "url": "https://www.amazon.ca/dp/B0GVJPXVP8",
+          "last_error": "BSR not found",
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "rank": 4752,
@@ -642,14 +662,14 @@
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.com.au/dp/B0GVJPXVP8",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
-          "rank": 1057789,
+          "rank": 1057998,
           "category": "Bücher",
           "all_ranks": [
             {
-              "rank": 1057789,
+              "rank": 1057998,
               "category": "Bücher"
             },
             {
@@ -665,20 +685,20 @@
               "category": "Finanzwirtschaft"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.de/dp/B0GVJPXVP8"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
-          "rank": 1566772,
+          "rank": 1566906,
           "category": "Libri",
           "all_ranks": [
             {
-              "rank": 1566772,
+              "rank": 1566906,
               "category": "Libri"
             },
             {
@@ -686,7 +706,7 @@
               "category": "Impresa, strategia e gestione"
             },
             {
-              "rank": 6904,
+              "rank": 6905,
               "category": "Libri in altre lingue"
             },
             {
@@ -694,17 +714,17 @@
               "category": "Libri in inglese"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.it/dp/B0GVJPXVP8"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
           "rank": 74,
@@ -715,11 +735,11 @@
               "category": "Importados sobre Finanças Corporativas"
             },
             {
-              "rank": 340,
+              "rank": 334,
               "category": "Importados sobre Finanças e Investimentos"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.com.br/dp/B0GVJPXVP8"
         },
@@ -744,7 +764,7 @@
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.com.mx/dp/B0GVJPXVP8",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "rank": 1081,
@@ -763,7 +783,7 @@
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.nl/dp/B0GVJPXVP8",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "rank": 526,
@@ -778,11 +798,11 @@
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.se/dp/B0GVJPXVP8",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "rank": 638,
@@ -797,38 +817,38 @@
           "asin": "B0GVJPXVP8",
           "url": "https://www.amazon.com.be/dp/B0GVJPXVP8",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       }
     },
     "ai_prompts_financial_analysis": {
       "kindle": {
         "US": {
-          "rank": 89065,
+          "rank": 104206,
           "category": "Kindle Store",
           "all_ranks": [
             {
-              "rank": 89065,
+              "rank": 104206,
               "category": "Kindle Store"
             },
             {
-              "rank": 9,
+              "rank": 13,
               "category": "Investing Portfolio Management"
             },
             {
-              "rank": 25,
+              "rank": 30,
               "category": "Generative AI (Kindle Store)"
             },
             {
-              "rank": 32,
+              "rank": 39,
               "category": "Analysis & Trading Investing Strategies"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GS5RL6XS",
           "url": "https://www.amazon.com/dp/B0GS5RL6XS"
         },
@@ -857,55 +877,55 @@
           "asin": "B0GS5RL6XS",
           "url": "https://www.amazon.co.uk/dp/B0GS5RL6XS",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
-          "rank": 23482,
+          "rank": 23539,
           "category": "Kindle Store",
           "all_ranks": [
             {
-              "rank": 23482,
+              "rank": 23539,
               "category": "Kindle Store"
             },
             {
-              "rank": 431,
+              "rank": 435,
               "category": "Computers & Technology eBooks"
             },
             {
-              "rank": 1095,
+              "rank": 1099,
               "category": "Computers & Internet"
             },
             {
-              "rank": 1341,
+              "rank": 1345,
               "category": "Business & Investing eBooks"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GS5RL6XS",
           "url": "https://www.amazon.in/dp/B0GS5RL6XS"
         },
         "CA": {
-          "rank": 461534,
+          "rank": 465027,
           "category": "Kindle Store",
           "all_ranks": [
             {
-              "rank": 461534,
+              "rank": 465027,
               "category": "Kindle Store"
             },
             {
-              "rank": 393,
+              "rank": 394,
               "category": "Investment Portfolio Management"
             },
             {
-              "rank": 464,
+              "rank": 461,
               "category": "Manager's Guides to Computing"
             },
             {
-              "rank": 675,
+              "rank": 672,
               "category": "Generative AI"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GS5RL6XS",
           "url": "https://www.amazon.ca/dp/B0GS5RL6XS"
         },
@@ -934,50 +954,50 @@
           "asin": "B0GS5RL6XS",
           "url": "https://www.amazon.com.au/dp/B0GS5RL6XS",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 294690,
+          "rank": 292601,
           "category": "Loja Kindle",
           "all_ranks": [
             {
-              "rank": 294690,
+              "rank": 292601,
               "category": "Loja Kindle"
             },
             {
-              "rank": 2578,
+              "rank": 2534,
               "category": "Computação, internet e mídia digital em inglês"
             },
             {
-              "rank": 2638,
+              "rank": 2591,
               "category": "Computação, Informática e Mídias Digitais em Línguas Estrangeiras"
             },
             {
-              "rank": 3785,
+              "rank": 3733,
               "category": "Negócios e economia em inglês"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GS5RL6XS",
           "url": "https://www.amazon.com.br/dp/B0GS5RL6XS"
         },
@@ -998,7 +1018,7 @@
           "asin": "B0GS5RL6XS",
           "url": "https://www.amazon.com.mx/dp/B0GS5RL6XS",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "rank": 764,
@@ -1013,48 +1033,48 @@
           "asin": "B0GS5RL6XS",
           "url": "https://www.amazon.nl/dp/B0GS5RL6XS",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       },
       "paperback": {
         "US": {
-          "rank": 362177,
+          "rank": 446432,
           "category": "Books",
           "all_ranks": [
             {
-              "rank": 362177,
+              "rank": 446432,
               "category": "Books"
             },
             {
-              "rank": 49,
+              "rank": 60,
               "category": "Generative AI (Books)"
             },
             {
-              "rank": 117,
+              "rank": 144,
               "category": "Investment Analysis & Strategy"
             },
             {
-              "rank": 1227,
+              "rank": 1485,
               "category": "Budgeting & Money Management (Books)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "9357823662",
           "url": "https://www.amazon.com/dp/9357823662"
         },
@@ -1083,22 +1103,22 @@
           "asin": "9357823662",
           "url": "https://www.amazon.co.uk/AI-Prompts-Financial-Analysis-Practical/dp/9357823662/ref=tmm_pap_swatch_0",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
-          "rank": 2080098,
+          "rank": 2078532,
           "category": "Books",
           "all_ranks": [
             {
-              "rank": 2080098,
+              "rank": 2078532,
               "category": "Books"
             },
             {
-              "rank": 464,
+              "rank": 461,
               "category": "Manager's Guides to Computing"
             },
             {
-              "rank": 675,
+              "rank": 672,
               "category": "Generative AI"
             },
             {
@@ -1106,7 +1126,7 @@
               "category": "Investment Analysis & Strategy"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "9357823662",
           "url": "https://www.amazon.ca/dp/9357823662"
         },
@@ -1123,14 +1143,14 @@
           "asin": "9357823662",
           "url": "https://www.amazon.com.au/dp/9357823662",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
-          "rank": 615962,
+          "rank": 616163,
           "category": "Bücher",
           "all_ranks": [
             {
-              "rank": 615962,
+              "rank": 616163,
               "category": "Bücher"
             },
             {
@@ -1142,11 +1162,11 @@
               "category": "Generative KI"
             },
             {
-              "rank": 1956,
+              "rank": 1958,
               "category": "Ratgeber Börse & Geld"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "9357823662",
           "url": "https://www.amazon.de/dp/9357823662"
         },
@@ -1171,55 +1191,55 @@
           "asin": "9357823662",
           "url": "https://www.amazon.fr/dp/9357823662",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
-          "rank": 1139801,
+          "rank": 1139930,
           "category": "Libri",
           "all_ranks": [
             {
-              "rank": 1139801,
+              "rank": 1139930,
               "category": "Libri"
             },
             {
-              "rank": 559747,
+              "rank": 559783,
               "category": "Libri in inglese"
             },
             {
-              "rank": 606772,
+              "rank": 606819,
               "category": "Libri in altre lingue"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "9357823662",
           "url": "https://www.amazon.it/dp/9357823662"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 551271,
+          "rank": 550517,
           "category": "Livros",
           "all_ranks": [
             {
-              "rank": 551271,
+              "rank": 550517,
               "category": "Livros"
             },
             {
-              "rank": 4019,
+              "rank": 3934,
               "category": "Computação, Informática e Mídias Digitais"
             },
             {
-              "rank": 7228,
+              "rank": 7103,
               "category": "Administração, Negócios e Economia"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "9357823662",
           "url": "https://www.amazon.com.br/dp/9357823662"
         },
@@ -1248,7 +1268,7 @@
           "asin": "9357823662",
           "url": "https://www.amazon.com.mx/dp/9357823662",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "rank": 732,
@@ -1267,79 +1287,79 @@
           "asin": "9357823662",
           "url": "https://www.amazon.nl/dp/9357823662",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       }
     },
     "wealth_code_shivaji": {
       "kindle": {
         "US": {
-          "rank": 582024,
+          "rank": 632443,
           "category": "Kindle Store",
           "all_ranks": [
             {
-              "rank": 582024,
+              "rank": 632443,
               "category": "Kindle Store"
             },
             {
-              "rank": 132,
+              "rank": 146,
               "category": "Historical Asian Biographies (Kindle Store)"
             },
             {
-              "rank": 264,
+              "rank": 293,
               "category": "Wealth Management (Kindle Store)"
             },
             {
-              "rank": 738,
+              "rank": 816,
               "category": "Wealth Management (Books)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0D8R41W2F",
           "url": "https://www.amazon.com/dp/B0D8R41W2F"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
-          "rank": 111352,
+          "rank": 111407,
           "category": "Kindle Store",
           "all_ranks": [
             {
-              "rank": 111352,
+              "rank": 111407,
               "category": "Kindle Store"
             },
             {
-              "rank": 4481,
+              "rank": 4485,
               "category": "Business, Strategy & Management"
             },
             {
-              "rank": 10383,
+              "rank": 10388,
               "category": "Analysis & Strategy"
             },
             {
-              "rank": 12678,
+              "rank": 12685,
               "category": "Biographies, Diaries & True Accounts"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0D8R41W2F",
           "url": "https://www.amazon.in/dp/B0D8R41W2F"
         },
@@ -1356,18 +1376,18 @@
           "asin": "B0D8R41W2F",
           "url": "https://www.amazon.ca/dp/B0D8R41W2F",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
-          "rank": 1311332,
+          "rank": 1311386,
           "category": "Kindle-Shop",
           "all_ranks": [
             {
-              "rank": 1311332,
+              "rank": 1311386,
               "category": "Kindle-Shop"
             },
             {
@@ -1383,101 +1403,101 @@
               "category": "Bankwesen & Börse"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0D8R41W2F",
           "url": "https://www.amazon.de/dp/B0D8R41W2F"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 888139,
+          "rank": 888747,
           "category": "Loja Kindle",
           "all_ranks": [
             {
-              "rank": 888139,
+              "rank": 888747,
               "category": "Loja Kindle"
             },
             {
-              "rank": 3139,
+              "rank": 3142,
               "category": "Importados sobre Investimento"
             },
             {
-              "rank": 4379,
+              "rank": 4380,
               "category": "Biografias Importadas e Casos Verdadeiros Históricos"
             },
             {
-              "rank": 15545,
+              "rank": 15552,
               "category": "Biografias e histórias reais em inglês"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0D8R41W2F",
           "url": "https://www.amazon.com.br/dp/B0D8R41W2F"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       },
       "paperback": {
         "US": {
-          "rank": 3728,
+          "rank": 4108,
           "category": "Investing (Books)",
           "all_ranks": [
             {
-              "rank": 3728,
+              "rank": 4108,
               "category": "Investing (Books)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GWWG34W6",
           "url": "https://www.amazon.com/dp/B0GWWG34W6"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
           "rank": 6173,
@@ -1488,97 +1508,97 @@
               "category": "Finanzierung & Investition"
             },
             {
-              "rank": 1800985,
+              "rank": 1801079,
               "category": "Fremdsprachige Bücher          Kunden"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GWWG34W6",
           "url": "https://www.amazon.de/dp/B0GWWG34W6"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 4379,
+          "rank": 4380,
           "category": "Biografias Importadas e Casos Verdadeiros Históricos",
           "all_ranks": [
             {
-              "rank": 4379,
+              "rank": 4380,
               "category": "Biografias Importadas e Casos Verdadeiros Históricos"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GWWG34W6",
           "url": "https://www.amazon.com.br/dp/B0GWWG34W6"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       },
       "hardcover": {
         "US": {
-          "rank": 3728,
+          "rank": 4108,
           "category": "Investing (Books)",
           "all_ranks": [
             {
-              "rank": 3728,
+              "rank": 4108,
               "category": "Investing (Books)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H9FCDVVB",
           "url": "https://www.amazon.com/dp/B0H9FCDVVB"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
           "rank": 6173,
@@ -1593,150 +1613,150 @@
               "category": "Bankwesen & Börse"
             },
             {
-              "rank": 1800985,
+              "rank": 1801079,
               "category": "Fremdsprachige Bücher          Kunden"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H9FCDVVB",
           "url": "https://www.amazon.de/dp/B0H9FCDVVB"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       }
     },
     "stop_losing_money": {
       "kindle": {
         "US": {
-          "rank": 580995,
+          "rank": 630783,
           "category": "Kindle Store",
           "all_ranks": [
             {
-              "rank": 580995,
+              "rank": 630783,
               "category": "Kindle Store"
             },
             {
-              "rank": 188,
+              "rank": 210,
               "category": "Investing Portfolio Management"
             },
             {
-              "rank": 399,
+              "rank": 438,
               "category": "Investment Portfolio Management"
             },
             {
-              "rank": 1202,
+              "rank": 1337,
               "category": "Personal Finance (Kindle Store)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0G7YSZZJM",
           "url": "https://www.amazon.com/dp/B0G7YSZZJM"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
-          "rank": 204948,
+          "rank": 205002,
           "category": "Kindle Store",
           "all_ranks": [
             {
-              "rank": 204948,
+              "rank": 205002,
               "category": "Kindle Store"
             },
             {
-              "rank": 8671,
+              "rank": 8672,
               "category": "Business, Strategy & Management"
             },
             {
-              "rank": 16256,
+              "rank": 16267,
               "category": "Self-Help eBooks"
             },
             {
-              "rank": 18343,
+              "rank": 18344,
               "category": "Analysis & Strategy"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0G7YSZZJM",
           "url": "https://www.amazon.in/dp/B0G7YSZZJM"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 735773,
+          "rank": 736061,
           "category": "Loja Kindle",
           "all_ranks": [
             {
-              "rank": 735773,
+              "rank": 736061,
               "category": "Loja Kindle"
             },
             {
@@ -1744,96 +1764,96 @@
               "category": "Importados sobre Finanças Pessoais"
             },
             {
-              "rank": 2422,
+              "rank": 2424,
               "category": "Importados sobre Investimento"
             },
             {
-              "rank": 14647,
+              "rank": 14653,
               "category": "Autoajuda e desenvolvimento pessoal em inglês"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0G7YSZZJM",
           "url": "https://www.amazon.com.br/dp/B0G7YSZZJM"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       },
       "paperback": {
         "US": {
-          "rank": 8415520,
+          "rank": 8420314,
           "category": "Books",
           "all_ranks": [
             {
-              "rank": 8415520,
+              "rank": 8420314,
               "category": "Books"
             },
             {
-              "rank": 5601,
+              "rank": 6218,
               "category": "Personal Finance (Books)"
             },
             {
-              "rank": 8746,
+              "rank": 8745,
               "category": "Introduction to Investing"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GWHZLVK8",
           "url": "https://www.amazon.com/dp/B0GWHZLVK8"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
           "rank": 1141,
@@ -1844,68 +1864,68 @@
               "category": "Importados sobre Finanças Pessoais"
             },
             {
-              "rank": 2422,
+              "rank": 2424,
               "category": "Importados sobre Investimento"
             },
             {
-              "rank": 25584,
+              "rank": 25591,
               "category": "Desenvolvimento Pessoal e Autoajuda"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GWHZLVK8",
           "url": "https://www.amazon.com.br/dp/B0GWHZLVK8"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       }
     },
     "ai_prompts_equity_research": {
       "hardcover": {
         "US": {
-          "rank": 3180401,
+          "rank": 3207222,
           "category": "Books",
           "all_ranks": [
             {
-              "rank": 3180401,
+              "rank": 3207222,
               "category": "Books"
             },
             {
-              "rank": 51,
+              "rank": 61,
               "category": "Investment Portfolio Management"
             },
             {
-              "rank": 117,
+              "rank": 144,
               "category": "Investment Analysis & Strategy"
             },
             {
-              "rank": 1678,
+              "rank": 1690,
               "category": "Business Finance"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GSBV7QX9",
           "url": "https://www.amazon.com/dp/B0GSBV7QX9"
         },
@@ -1922,18 +1942,18 @@
           "asin": "B0GSBV7QX9",
           "url": "https://www.amazon.co.uk/dp/B0GSBV7QX9",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
-          "rank": 393,
+          "rank": 394,
           "category": "Investment Portfolio Management",
           "all_ranks": [
             {
-              "rank": 393,
+              "rank": 394,
               "category": "Investment Portfolio Management"
             },
             {
@@ -1941,11 +1961,11 @@
               "category": "Investment Analysis & Strategy"
             },
             {
-              "rank": 6012,
+              "rank": 6024,
               "category": "Management (Books)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GSBV7QX9",
           "url": "https://www.amazon.ca/dp/B0GSBV7QX9"
         },
@@ -1962,14 +1982,14 @@
           "asin": "B0GSBV7QX9",
           "url": "https://www.amazon.com.au/dp/B0GSBV7QX9",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
-          "rank": 2512480,
+          "rank": 2512696,
           "category": "Bücher",
           "all_ranks": [
             {
-              "rank": 2512480,
+              "rank": 2512696,
               "category": "Bücher"
             },
             {
@@ -1981,57 +2001,57 @@
               "category": "Finanzwirtschaft"
             },
             {
-              "rank": 269734,
+              "rank": 269830,
               "category": "Fremdsprachige Bücher          Kunden"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GSBV7QX9",
           "url": "https://www.amazon.de/dp/B0GSBV7QX9"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
-          "rank": 559747,
+          "rank": 559783,
           "category": "Libri in inglese",
           "all_ranks": [
             {
-              "rank": 559747,
+              "rank": 559783,
               "category": "Libri in inglese"
             },
             {
-              "rank": 606772,
+              "rank": 606819,
               "category": "Libri in altre lingue"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GSBV7QX9",
           "url": "https://www.amazon.it/dp/B0GSBV7QX9"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 799958,
+          "rank": 800702,
           "category": "Livros",
           "all_ranks": [
             {
-              "rank": 799958,
+              "rank": 800702,
               "category": "Livros"
             },
             {
-              "rank": 1586,
+              "rank": 1588,
               "category": "Importados sobre Finanças e Investimentos"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0GSBV7QX9",
           "url": "https://www.amazon.com.br/dp/B0GSBV7QX9"
         },
@@ -2056,7 +2076,7 @@
           "asin": "B0GSBV7QX9",
           "url": "https://www.amazon.com.mx/dp/B0GSBV7QX9",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "rank": 764,
@@ -2075,117 +2095,117 @@
           "asin": "B0GSBV7QX9",
           "url": "https://www.amazon.nl/dp/B0GSBV7QX9",
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       }
     },
     "claude_cowork_finance": {
       "kindle": {
         "US": {
-          "rank": 358188,
+          "rank": 408812,
           "category": "Kindle Store",
           "all_ranks": [
             {
-              "rank": 358188,
+              "rank": 408812,
               "category": "Kindle Store"
             },
             {
-              "rank": 245,
+              "rank": 189,
+              "category": "Generative AI (Books)"
+            },
+            {
+              "rank": 310,
               "category": "Generative AI (Kindle Store)"
             },
             {
-              "rank": 263,
+              "rank": 313,
               "category": "Analysis & Trading Investing Strategies"
-            },
-            {
-              "rank": 392,
-              "category": "Generative AI (Books)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H1R2GZX9",
           "url": "https://www.amazon.com/dp/B0H1R2GZX9"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
-          "rank": 218895,
+          "rank": 218950,
           "category": "Kindle Store",
           "all_ranks": [
             {
-              "rank": 218895,
+              "rank": 218950,
               "category": "Kindle Store"
             },
             {
-              "rank": 7887,
+              "rank": 7892,
               "category": "Computers & Technology eBooks"
             },
             {
-              "rank": 13210,
+              "rank": 13215,
               "category": "Computers & Internet"
             },
             {
-              "rank": 14620,
+              "rank": 14622,
               "category": "Business & Investing eBooks"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H1R2GZX9",
           "url": "https://www.amazon.in/dp/B0H1R2GZX9"
         },
         "CA": {
-          "rank": 2076,
+          "rank": 2077,
           "category": "Generative AI",
           "all_ranks": [
             {
-              "rank": 2076,
+              "rank": 2077,
               "category": "Generative AI"
             },
             {
-              "rank": 2713,
+              "rank": 2714,
               "category": "Investment Analysis & Strategy"
             },
             {
-              "rank": 5474,
+              "rank": 5476,
               "category": "Finance in Accounting"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H1R2GZX9",
           "url": "https://www.amazon.ca/dp/B0H1R2GZX9"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
-          "rank": 981901,
+          "rank": 981965,
           "category": "Kindle-Shop",
           "all_ranks": [
             {
-              "rank": 981901,
+              "rank": 981965,
               "category": "Kindle-Shop"
             },
             {
-              "rank": 1191,
+              "rank": 1190,
               "category": "Generative KI"
             },
             {
@@ -2193,128 +2213,128 @@
               "category": "Finanzwirtschaft"
             },
             {
-              "rank": 7528,
+              "rank": 7531,
               "category": "Computer & Internet"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H1R2GZX9",
           "url": "https://www.amazon.de/dp/B0H1R2GZX9"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 109714,
+          "rank": 118998,
           "category": "Loja Kindle",
           "all_ranks": [
             {
-              "rank": 109714,
+              "rank": 118998,
               "category": "Loja Kindle"
             },
             {
-              "rank": 115,
+              "rank": 124,
               "category": "Importados sobre Finanças e Investimentos"
             },
             {
-              "rank": 556,
+              "rank": 588,
               "category": "Computação, internet e mídia digital em inglês"
             },
             {
-              "rank": 563,
+              "rank": 594,
               "category": "Computação, Informática e Mídias Digitais em Línguas Estrangeiras"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H1R2GZX9",
           "url": "https://www.amazon.com.br/dp/B0H1R2GZX9"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       },
       "paperback": {
         "US": {
-          "rank": 1610779,
+          "rank": 334509,
           "category": "Books",
           "all_ranks": [
             {
-              "rank": 1610779,
+              "rank": 334509,
               "category": "Books"
             },
             {
-              "rank": 392,
+              "rank": 189,
               "category": "Generative AI (Books)"
             },
             {
-              "rank": 528,
+              "rank": 324,
               "category": "Investment Analysis & Strategy"
             },
             {
-              "rank": 1582,
+              "rank": 927,
               "category": "Finance (Books)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H2CZKK2W",
           "url": "https://www.amazon.com/dp/B0H2CZKK2W"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
-          "rank": 1965629,
+          "rank": 1966149,
           "category": "Books",
           "all_ranks": [
             {
-              "rank": 1965629,
+              "rank": 1966149,
               "category": "Books"
             },
             {
-              "rank": 2076,
+              "rank": 2077,
               "category": "Generative AI"
             },
             {
-              "rank": 2713,
+              "rank": 2714,
               "category": "Investment Analysis & Strategy"
             },
             {
@@ -2322,20 +2342,20 @@
               "category": "AI Machine Learning"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H2CZKK2W",
           "url": "https://www.amazon.ca/dp/B0H2CZKK2W"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
-          "rank": 1348906,
+          "rank": 1349120,
           "category": "Bücher",
           "all_ranks": [
             {
-              "rank": 1348906,
+              "rank": 1349120,
               "category": "Bücher"
             },
             {
@@ -2343,7 +2363,7 @@
               "category": "Aktienanalyse"
             },
             {
-              "rank": 1191,
+              "rank": 1190,
               "category": "Generative KI"
             },
             {
@@ -2351,116 +2371,116 @@
               "category": "Finanzwirtschaft"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H2CZKK2W",
           "url": "https://www.amazon.de/dp/B0H2CZKK2W"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 487872,
+          "rank": 496848,
           "category": "Livros",
           "all_ranks": [
             {
-              "rank": 487872,
+              "rank": 496848,
               "category": "Livros"
             },
             {
-              "rank": 115,
+              "rank": 124,
               "category": "Importados sobre Finanças e Investimentos"
             },
             {
-              "rank": 949,
+              "rank": 1021,
               "category": "Computação, Informática e Mídias Digitais"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H2CZKK2W",
           "url": "https://www.amazon.com.br/dp/B0H2CZKK2W"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       },
       "hardcover": {
         "US": {
-          "rank": 3591108,
+          "rank": 3626613,
           "category": "Books",
           "all_ranks": [
             {
-              "rank": 3591108,
+              "rank": 3626613,
               "category": "Books"
             },
             {
-              "rank": 392,
+              "rank": 189,
               "category": "Generative AI (Books)"
             },
             {
-              "rank": 528,
+              "rank": 324,
               "category": "Investment Analysis & Strategy"
             },
             {
-              "rank": 1582,
+              "rank": 927,
               "category": "Finance (Books)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H2CWS6K7",
           "url": "https://www.amazon.com/dp/B0H2CWS6K7"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
-          "rank": 2076,
+          "rank": 2077,
           "category": "Generative AI",
           "all_ranks": [
             {
-              "rank": 2076,
+              "rank": 2077,
               "category": "Generative AI"
             },
             {
-              "rank": 2713,
+              "rank": 2714,
               "category": "Investment Analysis & Strategy"
             },
             {
@@ -2468,13 +2488,13 @@
               "category": "AI Machine Learning"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H2CWS6K7",
           "url": "https://www.amazon.ca/dp/B0H2CWS6K7"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
           "rank": 574,
@@ -2485,7 +2505,7 @@
               "category": "Aktienanalyse"
             },
             {
-              "rank": 1191,
+              "rank": 1190,
               "category": "Generative KI"
             },
             {
@@ -2493,118 +2513,118 @@
               "category": "Finanzwirtschaft"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H2CWS6K7",
           "url": "https://www.amazon.de/dp/B0H2CWS6K7"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 115,
+          "rank": 124,
           "category": "Importados sobre Finanças e Investimentos",
           "all_ranks": [
             {
-              "rank": 115,
+              "rank": 124,
               "category": "Importados sobre Finanças e Investimentos"
             },
             {
-              "rank": 949,
+              "rank": 1021,
               "category": "Computação, Informática e Mídias Digitais"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H2CWS6K7",
           "url": "https://www.amazon.com.br/dp/B0H2CWS6K7"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       }
     },
     "claude_ai_finance_es": {
       "kindle": {
         "US": {
-          "rank": 575941,
+          "rank": 623168,
           "category": "Kindle Store",
           "all_ranks": [
             {
-              "rank": 575941,
+              "rank": 623168,
               "category": "Kindle Store"
             },
             {
-              "rank": 33,
+              "rank": 43,
               "category": "Valuation (Kindle Store)"
             },
             {
-              "rank": 89,
+              "rank": 100,
               "category": "Information, Internet & Digital Media in Spanish"
             },
             {
-              "rank": 93,
+              "rank": 116,
               "category": "Valuation (Books)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H57YSP56",
           "url": "https://www.amazon.com/dp/B0H57YSP56"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
-          "rank": 1344084,
+          "rank": 1344139,
           "category": "Kindle-Shop",
           "all_ranks": [
             {
-              "rank": 1344084,
+              "rank": 1344139,
               "category": "Kindle-Shop"
             },
             {
@@ -2620,32 +2640,32 @@
               "category": "Generative KI"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H57YSP56",
           "url": "https://www.amazon.de/dp/B0H57YSP56"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 755941,
+          "rank": 756227,
           "category": "Loja Kindle",
           "all_ranks": [
             {
-              "rank": 755941,
+              "rank": 756227,
               "category": "Loja Kindle"
             },
             {
@@ -2661,76 +2681,76 @@
               "category": "Importados sobre Finanças e Investimentos"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H57YSP56",
           "url": "https://www.amazon.com.br/dp/B0H57YSP56"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       },
       "paperback": {
         "US": {
-          "rank": 3968053,
+          "rank": 3997921,
           "category": "Books",
           "all_ranks": [
             {
-              "rank": 3968053,
+              "rank": 3997921,
               "category": "Books"
             },
             {
-              "rank": 93,
+              "rank": 116,
               "category": "Valuation (Books)"
             },
             {
-              "rank": 819,
+              "rank": 914,
               "category": "Generative AI (Books)"
             },
             {
-              "rank": 28325,
+              "rank": 31636,
               "category": "Libros en español (Special Features Stores)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H9B6HXK2",
           "url": "https://www.amazon.com/dp/B0H9B6HXK2"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
           "rank": 2798,
@@ -2741,113 +2761,113 @@
               "category": "Generative KI"
             },
             {
-              "rank": 65924,
+              "rank": 65927,
               "category": "Computer & Internet"
             },
             {
-              "rank": 1861612,
+              "rank": 1861705,
               "category": "Fremdsprachige Bücher"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H9B6HXK2",
           "url": "https://www.amazon.de/dp/B0H9B6HXK2"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 18930,
+          "rank": 18932,
           "category": "Computação, Informática e Mídias Digitais",
           "all_ranks": [
             {
-              "rank": 18930,
+              "rank": 18932,
               "category": "Computação, Informática e Mídias Digitais"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H9B6HXK2",
           "url": "https://www.amazon.com.br/dp/B0H9B6HXK2"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       },
       "hardcover": {
         "US": {
-          "rank": 6564696,
+          "rank": 6560015,
           "category": "Books",
           "all_ranks": [
             {
-              "rank": 6564696,
+              "rank": 6560015,
               "category": "Books"
             },
             {
-              "rank": 93,
+              "rank": 116,
               "category": "Valuation (Books)"
             },
             {
-              "rank": 819,
+              "rank": 914,
               "category": "Generative AI (Books)"
             },
             {
-              "rank": 28325,
+              "rank": 31636,
               "category": "Libros en español (Special Features Stores)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H99G7KFX",
           "url": "https://www.amazon.com/dp/B0H99G7KFX"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
           "rank": 2798,
@@ -2858,122 +2878,122 @@
               "category": "Generative KI"
             },
             {
-              "rank": 65924,
+              "rank": 65927,
               "category": "Computer & Internet"
             },
             {
-              "rank": 1861612,
+              "rank": 1861705,
               "category": "Fremdsprachige Bücher"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H99G7KFX",
           "url": "https://www.amazon.de/dp/B0H99G7KFX"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 18930,
+          "rank": 18932,
           "category": "Computação, Informática e Mídias Digitais",
           "all_ranks": [
             {
-              "rank": 18930,
+              "rank": 18932,
               "category": "Computação, Informática e Mídias Digitais"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H99G7KFX",
           "url": "https://www.amazon.com.br/dp/B0H99G7KFX"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       }
     },
     "claude_ai_finance_de": {
       "kindle": {
         "US": {
-          "rank": 582599,
+          "rank": 633380,
           "category": "Kindle Store",
           "all_ranks": [
             {
-              "rank": 582599,
+              "rank": 633380,
               "category": "Kindle Store"
             },
             {
-              "rank": 8,
+              "rank": 9,
               "category": "Business & Economics in German"
             },
             {
-              "rank": 1277,
+              "rank": 1406,
               "category": "Investing (Kindle Store)"
             },
             {
-              "rank": 1647,
+              "rank": 1848,
               "category": "Business Economics (Kindle Store)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H2TGNDDV",
           "url": "https://www.amazon.com/dp/B0H2TGNDDV"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
-          "rank": 20161,
+          "rank": 20163,
           "category": "Kindle-Shop",
           "all_ranks": [
             {
-              "rank": 20161,
+              "rank": 20163,
               "category": "Kindle-Shop"
             },
             {
@@ -2989,32 +3009,32 @@
               "category": "Fachbücher Investment Banking"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H2TGNDDV",
           "url": "https://www.amazon.de/dp/B0H2TGNDDV"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
-          "rank": 111669,
+          "rank": 121719,
           "category": "Loja Kindle",
           "all_ranks": [
             {
-              "rank": 111669,
+              "rank": 121719,
               "category": "Loja Kindle"
             },
             {
@@ -3022,79 +3042,79 @@
               "category": "Negócios e economia em alemão"
             },
             {
-              "rank": 229,
+              "rank": 249,
               "category": "Importados sobre Investimento"
             },
             {
-              "rank": 1274,
+              "rank": 1378,
               "category": "Administração, Negócios e Economia em Línguas Estrangeiras"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H2TGNDDV",
           "url": "https://www.amazon.com.br/dp/B0H2TGNDDV"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       },
       "paperback": {
         "US": {
-          "rank": 5613,
+          "rank": 6313,
           "category": "Economics (Books)",
           "all_ranks": [
             {
-              "rank": 5613,
+              "rank": 6313,
               "category": "Economics (Books)"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H32M1F9Q",
           "url": "https://www.amazon.com/dp/B0H32M1F9Q"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
-          "rank": 359673,
+          "rank": 359873,
           "category": "Bücher",
           "all_ranks": [
             {
-              "rank": 359673,
+              "rank": 359873,
               "category": "Bücher"
             },
             {
@@ -3110,82 +3130,82 @@
               "category": "Finanzwirtschaft"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H32M1F9Q",
           "url": "https://www.amazon.de/dp/B0H32M1F9Q"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       },
       "hardcover": {
         "US": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "UK": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IN": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "CA": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "AU": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "DE": {
-          "rank": 755433,
+          "rank": 755635,
           "category": "Bücher",
           "all_ranks": [
             {
-              "rank": 755433,
+              "rank": 755635,
               "category": "Bücher"
             },
             {
@@ -3197,53 +3217,53 @@
               "category": "Finanzwirtschaft"
             }
           ],
-          "timestamp": "2026-12-29T02:30:03.590825+00:00",
+          "timestamp": "2026-12-29T05:00:06.046738+00:00",
           "asin": "B0H98B8CMY",
           "url": "https://www.amazon.de/dp/B0H98B8CMY"
         },
         "FR": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IT": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "ES": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "JP": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BR": {
           "last_error": "Not available (404)",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "MX": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "NL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "SE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "PL": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "BE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         },
         "IE": {
           "last_error": "BSR not found",
-          "error_timestamp": "2026-12-29T02:30:03.590825+00:00"
+          "error_timestamp": "2026-12-29T05:00:06.046738+00:00"
         }
       }
     }
@@ -4670,11 +4690,6 @@
         ],
         "BR": [
           {
-            "date": "2026-11-12",
-            "rank": 65762,
-            "category": "Loja Kindle"
-          },
-          {
             "date": "2026-11-13",
             "rank": 69877,
             "category": "Loja Kindle"
@@ -5117,6 +5132,11 @@
           {
             "date": "2026-12-29",
             "rank": 88921,
+            "category": "Loja Kindle"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 93636,
             "category": "Loja Kindle"
           }
         ],
@@ -5574,11 +5594,6 @@
         ],
         "IT": [
           {
-            "date": "2026-11-08",
-            "rank": 270130,
-            "category": "Kindle Store"
-          },
-          {
             "date": "2026-11-09",
             "rank": 272007,
             "category": "Kindle Store"
@@ -6021,6 +6036,11 @@
           {
             "date": "2026-12-29",
             "rank": 21975,
+            "category": "Kindle Store"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 21980,
             "category": "Kindle Store"
           }
         ]
@@ -7968,11 +7988,6 @@
         ],
         "BR": [
           {
-            "date": "2026-11-16",
-            "rank": 68313,
-            "category": "Livros"
-          },
-          {
             "date": "2026-11-17",
             "rank": 68287,
             "category": "Livros"
@@ -8415,6 +8430,11 @@
           {
             "date": "2026-12-29",
             "rank": 282056,
+            "category": "Livros"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 280075,
             "category": "Livros"
           }
         ],
@@ -9446,11 +9466,6 @@
             "category": "Importados sobre Finanças Corporativas"
           },
           {
-            "date": "2026-11-16",
-            "rank": 8,
-            "category": "Importados sobre Finanças Corporativas"
-          },
-          {
             "date": "2026-11-17",
             "rank": 8,
             "category": "Importados sobre Finanças Corporativas"
@@ -9889,6 +9904,11 @@
             "date": "2026-12-29",
             "rank": 74,
             "category": "Importados sobre Finanças Corporativas"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 74,
+            "category": "Importados sobre Finanças Corporativas"
           }
         ],
         "SE": [
@@ -9926,11 +9946,6 @@
           }
         ],
         "DE": [
-          {
-            "date": "2026-11-16",
-            "rank": 3431716,
-            "category": "Bücher"
-          },
           {
             "date": "2026-11-16",
             "rank": 3431716,
@@ -10375,14 +10390,14 @@
             "date": "2026-12-29",
             "rank": 1057789,
             "category": "Bücher"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 1057998,
+            "category": "Bücher"
           }
         ],
         "IT": [
-          {
-            "date": "2026-11-15",
-            "rank": 1455087,
-            "category": "Libri"
-          },
           {
             "date": "2026-11-16",
             "rank": 1456753,
@@ -10827,6 +10842,11 @@
             "date": "2026-12-29",
             "rank": 1566772,
             "category": "Libri"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 1566906,
+            "category": "Libri"
           }
         ]
       }
@@ -10834,11 +10854,6 @@
     "ai_prompts_financial_analysis": {
       "kindle": {
         "US": [
-          {
-            "date": "2026-11-11",
-            "rank": 130306,
-            "category": "Kindle Store"
-          },
           {
             "date": "2026-11-12",
             "rank": 149534,
@@ -11283,6 +11298,11 @@
             "date": "2026-12-29",
             "rank": 89065,
             "category": "Kindle Store"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 104206,
+            "category": "Kindle Store"
           }
         ],
         "UK": [
@@ -11313,11 +11333,6 @@
           }
         ],
         "IN": [
-          {
-            "date": "2026-11-11",
-            "rank": 30796,
-            "category": "Kindle Store"
-          },
           {
             "date": "2026-11-12",
             "rank": 39706,
@@ -11762,14 +11777,14 @@
             "date": "2026-12-29",
             "rank": 23482,
             "category": "Kindle Store"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 23539,
+            "category": "Kindle Store"
           }
         ],
         "CA": [
-          {
-            "date": "2026-11-11",
-            "rank": 268448,
-            "category": "Kindle Store"
-          },
           {
             "date": "2026-11-12",
             "rank": 279405,
@@ -12214,6 +12229,11 @@
             "date": "2026-12-29",
             "rank": 461534,
             "category": "Kindle Store"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 465027,
+            "category": "Kindle Store"
           }
         ],
         "AU": [
@@ -12283,11 +12303,6 @@
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-11",
-            "rank": 239244,
-            "category": "Loja Kindle"
-          },
           {
             "date": "2026-11-12",
             "rank": 242114,
@@ -12732,16 +12747,16 @@
             "date": "2026-12-29",
             "rank": 294690,
             "category": "Loja Kindle"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 292601,
+            "category": "Loja Kindle"
           }
         ]
       },
       "paperback": {
         "US": [
-          {
-            "date": "2026-11-11",
-            "rank": 1397563,
-            "category": "Books"
-          },
           {
             "date": "2026-11-12",
             "rank": 1410566,
@@ -13186,6 +13201,11 @@
             "date": "2026-12-29",
             "rank": 362177,
             "category": "Books"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 446432,
+            "category": "Books"
           }
         ],
         "UK": [
@@ -13216,11 +13236,6 @@
           }
         ],
         "CA": [
-          {
-            "date": "2026-11-11",
-            "rank": 210,
-            "category": "Manager's Guides to Computing"
-          },
           {
             "date": "2026-11-12",
             "rank": 223,
@@ -13665,6 +13680,11 @@
             "date": "2026-12-29",
             "rank": 2080098,
             "category": "Books"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 2078532,
+            "category": "Books"
           }
         ],
         "AU": [
@@ -13700,11 +13720,6 @@
           }
         ],
         "DE": [
-          {
-            "date": "2026-11-11",
-            "rank": 1225990,
-            "category": "Bücher"
-          },
           {
             "date": "2026-11-11",
             "rank": 1226084,
@@ -14149,6 +14164,11 @@
             "date": "2026-12-29",
             "rank": 615962,
             "category": "Bücher"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 616163,
+            "category": "Bücher"
           }
         ],
         "FR": [
@@ -14179,11 +14199,6 @@
           }
         ],
         "IT": [
-          {
-            "date": "2026-11-11",
-            "rank": 1071466,
-            "category": "Libri"
-          },
           {
             "date": "2026-11-11",
             "rank": 1071590,
@@ -14628,6 +14643,11 @@
             "date": "2026-12-29",
             "rank": 1139801,
             "category": "Libri"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 1139930,
+            "category": "Libri"
           }
         ],
         "NL": [
@@ -14665,11 +14685,6 @@
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-11",
-            "rank": 503591,
-            "category": "Livros"
-          },
           {
             "date": "2026-11-12",
             "rank": 506208,
@@ -15114,6 +15129,11 @@
             "date": "2026-12-29",
             "rank": 551271,
             "category": "Livros"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 550517,
+            "category": "Livros"
           }
         ]
       }
@@ -15121,11 +15141,6 @@
     "wealth_code_shivaji": {
       "kindle": {
         "US": [
-          {
-            "date": "2026-11-11",
-            "rank": 906538,
-            "category": "Kindle Store"
-          },
           {
             "date": "2026-11-11",
             "rank": 964895,
@@ -15570,14 +15585,14 @@
             "date": "2026-12-29",
             "rank": 582024,
             "category": "Kindle Store"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 632443,
+            "category": "Kindle Store"
           }
         ],
         "IN": [
-          {
-            "date": "2026-11-11",
-            "rank": 197150,
-            "category": "Kindle Store"
-          },
           {
             "date": "2026-11-11",
             "rank": 197104,
@@ -16022,14 +16037,14 @@
             "date": "2026-12-29",
             "rank": 111352,
             "category": "Kindle Store"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 111407,
+            "category": "Kindle Store"
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-11",
-            "rank": 836756,
-            "category": "Loja Kindle"
-          },
           {
             "date": "2026-11-11",
             "rank": 836108,
@@ -16474,6 +16489,11 @@
             "date": "2026-12-29",
             "rank": 888139,
             "category": "Loja Kindle"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 888747,
+            "category": "Loja Kindle"
           }
         ],
         "CA": [
@@ -16489,11 +16509,6 @@
           }
         ],
         "DE": [
-          {
-            "date": "2026-11-09",
-            "rank": 477778,
-            "category": "Kindle-Shop"
-          },
           {
             "date": "2026-11-11",
             "rank": 506941,
@@ -16938,16 +16953,16 @@
             "date": "2026-12-29",
             "rank": 1311332,
             "category": "Kindle-Shop"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 1311386,
+            "category": "Kindle-Shop"
           }
         ]
       },
       "paperback": {
         "US": [
-          {
-            "date": "2026-11-11",
-            "rank": 6266,
-            "category": "Investing (Books)"
-          },
           {
             "date": "2026-11-11",
             "rank": 6723,
@@ -17392,14 +17407,14 @@
             "date": "2026-12-29",
             "rank": 3728,
             "category": "Investing (Books)"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 4108,
+            "category": "Investing (Books)"
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-11",
-            "rank": 4065,
-            "category": "Biografias Importadas e Casos Verdadeiros Históricos"
-          },
           {
             "date": "2026-11-11",
             "rank": 4063,
@@ -17844,14 +17859,14 @@
             "date": "2026-12-29",
             "rank": 4379,
             "category": "Biografias Importadas e Casos Verdadeiros Históricos"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 4380,
+            "category": "Biografias Importadas e Casos Verdadeiros Históricos"
           }
         ],
         "DE": [
-          {
-            "date": "2026-11-09",
-            "rank": 1859,
-            "category": "Finanzierung & Investition"
-          },
           {
             "date": "2026-11-11",
             "rank": 1983,
@@ -18296,16 +18311,16 @@
             "date": "2026-12-29",
             "rank": 6173,
             "category": "Finanzierung & Investition"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 6173,
+            "category": "Finanzierung & Investition"
           }
         ]
       },
       "hardcover": {
         "US": [
-          {
-            "date": "2026-11-09",
-            "rank": 5066,
-            "category": "Investing (Books)"
-          },
           {
             "date": "2026-11-11",
             "rank": 6266,
@@ -18750,14 +18765,14 @@
             "date": "2026-12-29",
             "rank": 3728,
             "category": "Investing (Books)"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 4108,
+            "category": "Investing (Books)"
           }
         ],
         "DE": [
-          {
-            "date": "2026-11-08",
-            "rank": 1804,
-            "category": "Finanzierung & Investition"
-          },
           {
             "date": "2026-11-09",
             "rank": 1821,
@@ -19202,6 +19217,11 @@
             "date": "2026-12-29",
             "rank": 6173,
             "category": "Finanzierung & Investition"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 6173,
+            "category": "Finanzierung & Investition"
           }
         ]
       }
@@ -19209,11 +19229,6 @@
     "stop_losing_money": {
       "kindle": {
         "US": [
-          {
-            "date": "2026-11-11",
-            "rank": 898441,
-            "category": "Kindle Store"
-          },
           {
             "date": "2026-11-11",
             "rank": 951435,
@@ -19658,14 +19673,14 @@
             "date": "2026-12-29",
             "rank": 580995,
             "category": "Kindle Store"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 630783,
+            "category": "Kindle Store"
           }
         ],
         "IN": [
-          {
-            "date": "2026-11-11",
-            "rank": 206064,
-            "category": "Kindle Store"
-          },
           {
             "date": "2026-11-11",
             "rank": 206016,
@@ -20110,14 +20125,14 @@
             "date": "2026-12-29",
             "rank": 204948,
             "category": "Kindle Store"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 205002,
+            "category": "Kindle Store"
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-11",
-            "rank": 592865,
-            "category": "Loja Kindle"
-          },
           {
             "date": "2026-11-11",
             "rank": 600253,
@@ -20562,16 +20577,16 @@
             "date": "2026-12-29",
             "rank": 735773,
             "category": "Loja Kindle"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 736061,
+            "category": "Loja Kindle"
           }
         ]
       },
       "paperback": {
         "US": [
-          {
-            "date": "2026-11-11",
-            "rank": 7181558,
-            "category": "Books"
-          },
           {
             "date": "2026-11-11",
             "rank": 7233630,
@@ -21016,14 +21031,14 @@
             "date": "2026-12-29",
             "rank": 8415520,
             "category": "Books"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 8420314,
+            "category": "Books"
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-11",
-            "rank": 852,
-            "category": "Importados sobre Finanças Pessoais"
-          },
           {
             "date": "2026-11-11",
             "rank": 869,
@@ -21468,6 +21483,11 @@
             "date": "2026-12-29",
             "rank": 1141,
             "category": "Importados sobre Finanças Pessoais"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 1141,
+            "category": "Importados sobre Finanças Pessoais"
           }
         ]
       }
@@ -21475,11 +21495,6 @@
     "ai_prompts_equity_research": {
       "hardcover": {
         "US": [
-          {
-            "date": "2026-11-09",
-            "rank": 368616,
-            "category": "Books"
-          },
           {
             "date": "2026-11-11",
             "rank": 675209,
@@ -21924,6 +21939,11 @@
             "date": "2026-12-29",
             "rank": 3180401,
             "category": "Books"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 3207222,
+            "category": "Books"
           }
         ],
         "UK": [
@@ -21959,11 +21979,6 @@
           }
         ],
         "CA": [
-          {
-            "date": "2026-11-09",
-            "rank": 194,
-            "category": "Investment Portfolio Management"
-          },
           {
             "date": "2026-11-11",
             "rank": 205,
@@ -22408,6 +22423,11 @@
             "date": "2026-12-29",
             "rank": 393,
             "category": "Investment Portfolio Management"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 394,
+            "category": "Investment Portfolio Management"
           }
         ],
         "AU": [
@@ -22482,11 +22502,6 @@
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-09",
-            "rank": 751977,
-            "category": "Livros"
-          },
           {
             "date": "2026-11-11",
             "rank": 754234,
@@ -22931,14 +22946,14 @@
             "date": "2026-12-29",
             "rank": 799958,
             "category": "Livros"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 800702,
+            "category": "Livros"
           }
         ],
         "DE": [
-          {
-            "date": "2026-11-09",
-            "rank": 1700857,
-            "category": "Bücher"
-          },
           {
             "date": "2026-11-09",
             "rank": 1728413,
@@ -23383,14 +23398,14 @@
             "date": "2026-12-29",
             "rank": 2512480,
             "category": "Bücher"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 2512696,
+            "category": "Bücher"
           }
         ],
         "IT": [
-          {
-            "date": "2026-11-09",
-            "rank": 520138,
-            "category": "Libri in inglese"
-          },
           {
             "date": "2026-11-11",
             "rank": 522571,
@@ -23835,6 +23850,11 @@
             "date": "2026-12-29",
             "rank": 559747,
             "category": "Libri in inglese"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 559783,
+            "category": "Libri in inglese"
           }
         ]
       }
@@ -23842,11 +23862,6 @@
     "claude_cowork_finance": {
       "kindle": {
         "US": [
-          {
-            "date": "2026-11-14",
-            "rank": 505112,
-            "category": "Kindle Store"
-          },
           {
             "date": "2026-11-14",
             "rank": 252906,
@@ -24291,14 +24306,14 @@
             "date": "2026-12-29",
             "rank": 358188,
             "category": "Kindle Store"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 408812,
+            "category": "Kindle Store"
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-14",
-            "rank": 318845,
-            "category": "Loja Kindle"
-          },
           {
             "date": "2026-11-14",
             "rank": 317281,
@@ -24743,14 +24758,14 @@
             "date": "2026-12-29",
             "rank": 109714,
             "category": "Loja Kindle"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 118998,
+            "category": "Loja Kindle"
           }
         ],
         "IN": [
-          {
-            "date": "2026-11-14",
-            "rank": 60774,
-            "category": "Kindle Store"
-          },
           {
             "date": "2026-11-14",
             "rank": 60799,
@@ -25195,14 +25210,14 @@
             "date": "2026-12-29",
             "rank": 218895,
             "category": "Kindle Store"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 218950,
+            "category": "Kindle Store"
           }
         ],
         "DE": [
-          {
-            "date": "2026-11-14",
-            "rank": 941713,
-            "category": "Kindle-Shop"
-          },
           {
             "date": "2026-11-14",
             "rank": 941746,
@@ -25647,14 +25662,14 @@
             "date": "2026-12-29",
             "rank": 981901,
             "category": "Kindle-Shop"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 981965,
+            "category": "Kindle-Shop"
           }
         ],
         "CA": [
-          {
-            "date": "2026-11-14",
-            "rank": 1539,
-            "category": "Generative AI"
-          },
           {
             "date": "2026-11-14",
             "rank": 1542,
@@ -26099,16 +26114,16 @@
             "date": "2026-12-29",
             "rank": 2076,
             "category": "Generative AI"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 2077,
+            "category": "Generative AI"
           }
         ]
       },
       "paperback": {
         "US": [
-          {
-            "date": "2026-11-13",
-            "rank": 1587739,
-            "category": "Books"
-          },
           {
             "date": "2026-11-14",
             "rank": 1638786,
@@ -26553,14 +26568,14 @@
             "date": "2026-12-29",
             "rank": 1610779,
             "category": "Books"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 334509,
+            "category": "Books"
           }
         ],
         "DE": [
-          {
-            "date": "2026-11-13",
-            "rank": 1728010,
-            "category": "Bücher"
-          },
           {
             "date": "2026-11-14",
             "rank": 1731040,
@@ -27005,14 +27020,14 @@
             "date": "2026-12-29",
             "rank": 1348906,
             "category": "Bücher"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 1349120,
+            "category": "Bücher"
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-13",
-            "rank": 467,
-            "category": "Importados sobre Finanças e Investimentos"
-          },
           {
             "date": "2026-11-14",
             "rank": 469,
@@ -27457,14 +27472,14 @@
             "date": "2026-12-29",
             "rank": 487872,
             "category": "Livros"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 496848,
+            "category": "Livros"
           }
         ],
         "CA": [
-          {
-            "date": "2026-11-13",
-            "rank": 1773833,
-            "category": "Books"
-          },
           {
             "date": "2026-11-14",
             "rank": 1776887,
@@ -27909,16 +27924,16 @@
             "date": "2026-12-29",
             "rank": 1965629,
             "category": "Books"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 1966149,
+            "category": "Books"
           }
         ]
       },
       "hardcover": {
         "US": [
-          {
-            "date": "2026-11-13",
-            "rank": 4937048,
-            "category": "Books"
-          },
           {
             "date": "2026-11-14",
             "rank": 4952260,
@@ -28363,14 +28378,14 @@
             "date": "2026-12-29",
             "rank": 3591108,
             "category": "Books"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 3626613,
+            "category": "Books"
           }
         ],
         "DE": [
-          {
-            "date": "2026-11-13",
-            "rank": 718,
-            "category": "Aktienanalyse"
-          },
           {
             "date": "2026-11-14",
             "rank": 717,
@@ -28815,14 +28830,14 @@
             "date": "2026-12-29",
             "rank": 574,
             "category": "Aktienanalyse"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 574,
+            "category": "Aktienanalyse"
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-13",
-            "rank": 467,
-            "category": "Importados sobre Finanças e Investimentos"
-          },
           {
             "date": "2026-11-14",
             "rank": 469,
@@ -29267,14 +29282,14 @@
             "date": "2026-12-29",
             "rank": 115,
             "category": "Importados sobre Finanças e Investimentos"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 124,
+            "category": "Importados sobre Finanças e Investimentos"
           }
         ],
         "CA": [
-          {
-            "date": "2026-11-13",
-            "rank": 1528,
-            "category": "Generative AI"
-          },
           {
             "date": "2026-11-14",
             "rank": 1539,
@@ -29719,6 +29734,11 @@
             "date": "2026-12-29",
             "rank": 2076,
             "category": "Generative AI"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 2077,
+            "category": "Generative AI"
           }
         ]
       }
@@ -29726,11 +29746,6 @@
     "claude_ai_finance_es": {
       "kindle": {
         "US": [
-          {
-            "date": "2026-11-15",
-            "rank": 1304744,
-            "category": "Kindle Store"
-          },
           {
             "date": "2026-11-16",
             "rank": 1326437,
@@ -30175,14 +30190,14 @@
             "date": "2026-12-29",
             "rank": 575941,
             "category": "Kindle Store"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 623168,
+            "category": "Kindle Store"
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-15",
-            "rank": 689362,
-            "category": "Loja Kindle"
-          },
           {
             "date": "2026-11-15",
             "rank": 690671,
@@ -30627,14 +30642,14 @@
             "date": "2026-12-29",
             "rank": 755941,
             "category": "Loja Kindle"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 756227,
+            "category": "Loja Kindle"
           }
         ],
         "DE": [
-          {
-            "date": "2026-11-15",
-            "rank": 667677,
-            "category": "Kindle-Shop"
-          },
           {
             "date": "2026-11-16",
             "rank": 670163,
@@ -31079,16 +31094,16 @@
             "date": "2026-12-29",
             "rank": 1344084,
             "category": "Kindle-Shop"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 1344139,
+            "category": "Kindle-Shop"
           }
         ]
       },
       "paperback": {
         "US": [
-          {
-            "date": "2026-11-15",
-            "rank": 3042457,
-            "category": "Books"
-          },
           {
             "date": "2026-11-16",
             "rank": 3062374,
@@ -31533,14 +31548,14 @@
             "date": "2026-12-29",
             "rank": 3968053,
             "category": "Books"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 3997921,
+            "category": "Books"
           }
         ],
         "DE": [
-          {
-            "date": "2026-11-15",
-            "rank": 1114,
-            "category": "Generative KI"
-          },
           {
             "date": "2026-11-16",
             "rank": 1136,
@@ -31985,14 +32000,14 @@
             "date": "2026-12-29",
             "rank": 2798,
             "category": "Generative KI"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 2798,
+            "category": "Generative KI"
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-15",
-            "rank": 16797,
-            "category": "Computação, Informática e Mídias Digitais"
-          },
           {
             "date": "2026-11-16",
             "rank": 16830,
@@ -32437,16 +32452,16 @@
             "date": "2026-12-29",
             "rank": 18930,
             "category": "Computação, Informática e Mídias Digitais"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 18932,
+            "category": "Computação, Informática e Mídias Digitais"
           }
         ]
       },
       "hardcover": {
         "US": [
-          {
-            "date": "2026-11-15",
-            "rank": 6167804,
-            "category": "Books"
-          },
           {
             "date": "2026-11-16",
             "rank": 6176435,
@@ -32891,14 +32906,14 @@
             "date": "2026-12-29",
             "rank": 6564696,
             "category": "Books"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 6560015,
+            "category": "Books"
           }
         ],
         "DE": [
-          {
-            "date": "2026-11-15",
-            "rank": 1114,
-            "category": "Generative KI"
-          },
           {
             "date": "2026-11-16",
             "rank": 1136,
@@ -33343,14 +33358,14 @@
             "date": "2026-12-29",
             "rank": 2798,
             "category": "Generative KI"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 2798,
+            "category": "Generative KI"
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-15",
-            "rank": 16797,
-            "category": "Computação, Informática e Mídias Digitais"
-          },
           {
             "date": "2026-11-16",
             "rank": 16830,
@@ -33795,6 +33810,11 @@
             "date": "2026-12-29",
             "rank": 18930,
             "category": "Computação, Informática e Mídias Digitais"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 18932,
+            "category": "Computação, Informática e Mídias Digitais"
           }
         ]
       }
@@ -33802,11 +33822,6 @@
     "claude_ai_finance_de": {
       "kindle": {
         "US": [
-          {
-            "date": "2026-11-15",
-            "rank": 725310,
-            "category": "Kindle Store"
-          },
           {
             "date": "2026-11-16",
             "rank": 770130,
@@ -34251,14 +34266,14 @@
             "date": "2026-12-29",
             "rank": 582599,
             "category": "Kindle Store"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 633380,
+            "category": "Kindle Store"
           }
         ],
         "BR": [
-          {
-            "date": "2026-11-15",
-            "rank": 797077,
-            "category": "Loja Kindle"
-          },
           {
             "date": "2026-11-16",
             "rank": 798267,
@@ -34703,14 +34718,14 @@
             "date": "2026-12-29",
             "rank": 111669,
             "category": "Loja Kindle"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 121719,
+            "category": "Loja Kindle"
           }
         ],
         "DE": [
-          {
-            "date": "2026-11-15",
-            "rank": 12833,
-            "category": "Kindle-Shop"
-          },
           {
             "date": "2026-11-16",
             "rank": 12252,
@@ -35155,16 +35170,16 @@
             "date": "2026-12-29",
             "rank": 20161,
             "category": "Kindle-Shop"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 20163,
+            "category": "Kindle-Shop"
           }
         ]
       },
       "paperback": {
         "DE": [
-          {
-            "date": "2026-11-15",
-            "rank": 60348,
-            "category": "Bücher"
-          },
           {
             "date": "2026-11-16",
             "rank": 76270,
@@ -35609,14 +35624,14 @@
             "date": "2026-12-29",
             "rank": 359673,
             "category": "Bücher"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 359873,
+            "category": "Bücher"
           }
         ],
         "US": [
-          {
-            "date": "2026-11-15",
-            "rank": 7482,
-            "category": "Economics (Books)"
-          },
           {
             "date": "2026-11-15",
             "rank": 8083,
@@ -36061,16 +36076,16 @@
             "date": "2026-12-29",
             "rank": 5613,
             "category": "Economics (Books)"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 6313,
+            "category": "Economics (Books)"
           }
         ]
       },
       "hardcover": {
         "DE": [
-          {
-            "date": "2026-11-15",
-            "rank": 455620,
-            "category": "Bücher"
-          },
           {
             "date": "2026-11-16",
             "rank": 468086,
@@ -36514,6 +36529,11 @@
           {
             "date": "2026-12-29",
             "rank": 755433,
+            "category": "Bücher"
+          },
+          {
+            "date": "2026-12-29",
+            "rank": 755635,
             "category": "Bücher"
           }
         ]
